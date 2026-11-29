@@ -503,6 +503,7 @@ picture{display:contents}
     </a>
     <nav class="main" id="mainNav" aria-label="Primary">
       <a href="#/home" data-route="home">Home</a>
+      <a href="#/ebooks" data-route="ebooks">Shop</a>
       <a href="#/about" data-route="about">About</a>
       <a href="#/ebooks" data-route="ebooks">E-Books</a>
       <a href="#/music" data-route="music">Music</a>
@@ -1067,5 +1068,18 @@ picture{display:contents}
   });
 })();
 </script>
+
+<style>
+/* UX pass 30 Nov 2026: clearer navigation, bigger tap targets, anchors clear the fixed header */
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+section[id], div[id], main[id]{ scroll-margin-top:104px; }
+a:focus-visible, button:focus-visible{ outline:3px solid #805D3A; outline-offset:2px; }
+@media (pointer:coarse){
+  header nav a, .mnav a, footer a{ min-height:44px; display:inline-flex; align-items:center; padding:.5rem .75rem; }
+  .btn, a.btn, button{ min-height:44px; }
+}
+footer a{ font-size:1rem; }
+</style>
 </body>
 </html>
