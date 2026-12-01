@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Single-file SPA: Google ignores URL fragments, so hash routes
-     must NOT appear here. They are not separate URLs and listing them
-     wastes crawl budget and can be dropped by Google. The whole site
-     is one URL. Image entries below list the covers that live on it. -->
+<!-- The I.Quality Online homepage is a single-file SPA: Google ignores URL
+     fragments, so hash routes must NOT appear here. The legal pages are
+     separate indexable URLs and are listed individually below. Image
+     entries list the covers that live on the homepage. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://iqualityonline.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -27,6 +27,10 @@
       <image:title>The Ultimate Melbourne Travel Guide cover</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://iqualityonline.com/assets/tc-hustle-cover-billboard.png</image:loc>
+      <image:title>TC Hustle cover</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://iqualityonline.com/assets/zeus-podcast-cover.jpg</image:loc>
       <image:title>The Zeus Podcast cover</image:title>
     </image:image>
@@ -34,5 +38,41 @@
       <image:loc>https://iqualityonline.com/assets/rise-of-the-prophet-ep-cover.jpg</image:loc>
       <image:title>The Rise of the Prophet EP cover</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/terms</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/privacy</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/refunds</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/disclaimer</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/intellectual-property</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://iqualityonline.com/website-build-terms</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
