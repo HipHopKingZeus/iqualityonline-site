@@ -226,6 +226,10 @@ section.blk{padding:96px 0}
 .soon-note-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px}
 .ebooks-soon{margin-top:56px}
 .ebooks-soon .sec-head{margin-bottom:34px}
+.ebook-cat{margin-top:56px;scroll-margin-top:96px}
+.ebook-cat .sec-head{margin-bottom:34px}
+.cat-nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.cat-nav + .ebook-cat{margin-top:30px}
 
 /* ---------- split feature ---------- */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -755,12 +759,54 @@ picture{display:contents}
     <p>Every book and guide by Zaher Neket, with its real cover, and its price and buy link shown right next to it wherever it is on sale. Nothing else lives on this page, just the books.</p>
   </div></section>
   <section class="blk" style="padding-top:36px"><div class="wrap">
-    <div class="detail-grid">
-      <article class="feat single reveal"><a class="f-img" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="760" height="1216" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Book One</span><h3>The Magical Journey of Kitana and Brandon</h3><p>A magical adventure full of wonder, courage and heart. A storybook written to spark imagination, bravery and a love of reading in young readers everywhere.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$4.99</span><a class="btn btn-pri btn-sm" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener">Buy on Kindle AU</a></div><p style="font-size:.82rem;margin:6px 0 0">Amazon Australia price. Amazon US lists it in US dollars.</p></div></article>
-      <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="760" height="1086" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">E-Book · 11 Principles</span><h3>The Spiritual Survival Code</h3><p>Eleven principles to live by, written from real life, real faith and real recovery. Published on Gumroad on 20 November 2026, written by Zaher Neket.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$7.99</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free sample</a><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener">Buy on Gumroad</a></div></div></article>
-      <article class="feat single reveal"><a class="f-img travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><source srcset="assets/melbourne-travel-guide-cover.jpg" type="image/jpeg"><img src="assets/melbourne-travel-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1080" height="1440" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Travel Guide</span><h3>The Ultimate Melbourne Travel Guide</h3><p>Melbourne through the eyes of a local who loves this city, the places, the food and the hidden corners most visitors never find. Published live on Gumroad.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$24.99</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener">Buy Now</a></div><p style="margin:8px 0 0;font-size:.85rem;font-weight:600">Launch offer: use code ZAHER for 20 percent off, pay A$19.99.</p></div></article>
-    </div>
-    <div class="ebooks-soon">
+    <nav class="cat-nav reveal" aria-label="Browse the books by category">
+      <a class="btn btn-ghost btn-sm" href="#childrens-books" data-cat-link>Children's Books</a>
+      <a class="btn btn-ghost btn-sm" href="#faith-and-spirituality" data-cat-link>Faith and Spirituality</a>
+      <a class="btn btn-ghost btn-sm" href="#travel-guides" data-cat-link>Travel Guides</a>
+      <a class="btn btn-ghost btn-sm" href="#traffic-control-guides" data-cat-link>Traffic Control Guides</a>
+      <a class="btn btn-ghost btn-sm" href="#coming-soon" data-cat-link>Coming Soon</a>
+    </nav>
+    <section class="ebook-cat" id="childrens-books">
+      <div class="sec-head reveal">
+        <span class="tag">For Young Readers</span>
+        <h2>Children's Books</h2>
+        <p>Stories of wonder, written to spark imagination, bravery and a love of reading in young readers everywhere.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="feat single reveal"><a class="f-img" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="760" height="1216" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Book One</span><h3>The Magical Journey of Kitana and Brandon</h3><p>A magical adventure full of wonder, courage and heart. A storybook written to spark imagination, bravery and a love of reading in young readers everywhere.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$4.99</span><a class="btn btn-pri btn-sm" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener">Buy on Kindle AU</a></div><p style="font-size:.82rem;margin:6px 0 0">Amazon Australia price. Amazon US lists it in US dollars.</p></div></article>
+      </div>
+    </section>
+    <section class="ebook-cat" id="faith-and-spirituality">
+      <div class="sec-head reveal">
+        <span class="tag">Faith and Spirituality</span>
+        <h2>Faith and Spirituality</h2>
+        <p>A code for the soul: principles to live by, written from real life, real faith and real recovery.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="760" height="1086" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">E-Book · 11 Principles</span><h3>The Spiritual Survival Code</h3><p>Eleven principles to live by, written from real life, real faith and real recovery. Published on Gumroad on 20 November 2026, written by Zaher Neket.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$7.99</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free sample</a><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener">Buy on Gumroad</a></div></div></article>
+      </div>
+    </section>
+    <section class="ebook-cat" id="travel-guides">
+      <div class="sec-head reveal">
+        <span class="tag">Travel Guides</span>
+        <h2>Travel Guides</h2>
+        <p>Guides to the city we call home, written by a local who loves this city.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="feat single reveal"><a class="f-img travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><source srcset="assets/melbourne-travel-guide-cover.jpg" type="image/jpeg"><img src="assets/melbourne-travel-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1080" height="1440" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Travel Guide</span><h3>The Ultimate Melbourne Travel Guide</h3><p>Melbourne through the eyes of a local who loves this city, the places, the food and the hidden corners most visitors never find. Published live on Gumroad.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$24.99</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener">Buy Now</a></div><p style="margin:8px 0 0;font-size:.85rem;font-weight:600">Launch offer: use code ZAHER for 20 percent off, pay A$19.99.</p></div></article>
+      </div>
+    </section>
+    <section class="ebook-cat" id="traffic-control-guides">
+      <div class="sec-head reveal">
+        <span class="tag">TC Hustle · Business and Skills</span>
+        <h2>Traffic Control Guides</h2>
+        <p>Built on over 10 years in the industry, and on one thing: saving lives.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></article>
+      </div>
+    </section>
+    <div class="ebooks-soon" id="coming-soon">
       <div class="sec-head reveal">
         <span class="tag">Coming Soon</span>
         <h2>On the way</h2>
@@ -963,6 +1009,15 @@ picture{display:contents}
     a.addEventListener("click", function(e){
       if(currentRoute()!=="home"){ location.hash="#/home"; }
       setTimeout(function(){ var el=document.querySelector(a.getAttribute("href")); if(el) el.scrollIntoView({behavior: reduced?"auto":"smooth"}); }, 60);
+    });
+  });
+  // e-books category jump links: scroll inside the ebooks view without
+  // changing the hash, so the router never treats them as a route.
+  document.querySelectorAll('a[data-cat-link]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      var el=document.querySelector(a.getAttribute("href"));
+      if(el) el.scrollIntoView({behavior: reduced?"auto":"smooth"});
     });
   });
 
