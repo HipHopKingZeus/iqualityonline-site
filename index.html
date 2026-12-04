@@ -123,6 +123,21 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--panel2)}
 .btn-ghost:hover{background:var(--panel2);transform:translateY(-2px)}
 .btn-sm{padding:10px 18px;font-size:.9rem}
 
+/* ---------- Prophet's Circle waitlist form ---------- */
+.waitlist-form{margin:22px 0 6px}
+.waitlist-line{color:var(--ink);font-weight:600;margin:0 0 16px}
+.waitlist-fields{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+.waitlist-field{display:flex;flex-direction:column;gap:6px;flex:1 1 200px}
+.waitlist-field span{font-family:"Libre Franklin";font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.waitlist-field input{width:100%;box-sizing:border-box;background:var(--panel2);border:1px solid var(--line2);border-radius:12px;color:var(--ink);font:inherit;font-size:1rem;padding:12px 14px;min-height:44px}
+.waitlist-field input::placeholder{color:var(--faint)}
+.waitlist-field input:focus{outline:3px solid var(--blue);outline-offset:2px}
+.waitlist-honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.waitlist-note{color:var(--faint);font-size:.85rem;margin:12px 0 0}
+.waitlist-msg{margin:12px 0 0;font-weight:700;display:none}
+.waitlist-msg.ok{display:block;color:var(--gold)}
+.waitlist-msg.err{display:block;color:#ff8f8f}
+
 /* ---------- logo hero (first thing on the home page) ---------- */
 .logo-hero{padding:124px 22px 6px;text-align:center}
 .logo-link{display:inline-flex;flex-direction:column;align-items:center;gap:20px;text-decoration:none;border-radius:24px}
@@ -780,6 +795,20 @@ picture{display:contents}
       <span class="tag" style="color:var(--gold);font-family:'Libre Franklin';font-weight:800;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Free to Join</span>
       <h3 style="margin:10px 0 8px">Step inside The Prophet's Circle. A community, not a mailing list.</h3>
       <p style="color:var(--muted);margin:0 0 20px">Real people, real faith, real growth, walking together through Christ Consciousness. The Prophet's Circle is free, there is no charge to join. Step in through Instagram.</p>
+      <form id="circle-waitlist" class="waitlist-form" action="https://formsubmit.co/admin@iqualityonline.com" method="POST">
+        <p class="waitlist-line">Join the waitlist and be the first to know the moment the doors open. The Circle is free, always. No charge, no catch, just family.</p>
+        <div class="waitlist-fields">
+          <label class="waitlist-field"><span>First name</span><input type="text" name="name" autocomplete="given-name" placeholder="Your first name" required></label>
+          <label class="waitlist-field"><span>Email address</span><input type="email" name="email" autocomplete="email" placeholder="Your email address" required></label>
+          <button type="submit" class="btn btn-pri btn-sm">Join the waitlist</button>
+        </div>
+        <input type="text" name="_honey" class="waitlist-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New Prophet's Circle waitlist signup from iqualityonline.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://iqualityonline.com/#/circle">
+        <p class="waitlist-note">We will only ever email you about The Prophet's Circle. No spam, ever.</p>
+        <p class="waitlist-msg" id="circle-waitlist-msg" role="status" aria-live="polite"></p>
+      </form>
       <div class="hp-links"><a class="btn btn-pri btn-sm" href="https://www.instagram.com/theprophetscircle/" target="_blank" rel="noopener">Join The Prophet's Circle, free on Instagram</a></div>
     </div>
   </div></section>
@@ -1060,5 +1089,55 @@ a:focus-visible, button:focus-visible{ outline:3px solid #805D3A; outline-offset
 }
 footer a{ font-size:1rem; }
 </style>
+<script>
+(function(){
+  var form = document.getElementById('circle-waitlist');
+  if(!form) return;
+  var msg = document.getElementById('circle-waitlist-msg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    var name = form.querySelector('input[name="name"]').value.trim();
+    var email = form.querySelector('input[name="email"]').value.trim();
+    msg.className = 'waitlist-msg';
+    msg.textContent = '';
+    if(!name || !email){
+      msg.className = 'waitlist-msg err';
+      msg.textContent = 'Please add your first name and your email address, then try again.';
+      return;
+    }
+    if(form.querySelector('input[name="_honey"]').value){ return; }
+    btn.disabled = true;
+    btn.textContent = 'Joining...';
+    fetch('https://formsubmit.co/ajax/admin@iqualityonline.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        _subject: "New Prophet's Circle waitlist signup from iqualityonline.com",
+        _template: 'table',
+        _captcha: 'false'
+      })
+    }).then(function(r){ return r.json().catch(function(){ return {}; }); })
+    .then(function(data){
+      if(data && (data.success === true || data.success === 'true')){
+        form.reset();
+        msg.className = 'waitlist-msg ok';
+        msg.textContent = 'You are on the list, family. Welcome to The Prophet\u2019s Circle waitlist. You will be the first to know when the doors open.';
+      } else {
+        msg.className = 'waitlist-msg err';
+        msg.textContent = 'Something went wrong just now. Please try again, or email admin@iqualityonline.com and we will add you by hand.';
+      }
+    }).catch(function(){
+      msg.className = 'waitlist-msg err';
+      msg.textContent = 'Something went wrong just now. Please try again, or email admin@iqualityonline.com and we will add you by hand.';
+    }).finally(function(){
+      btn.disabled = false;
+      btn.textContent = 'Join the waitlist';
+    });
+  });
+})();
+</script>
 </body>
 </html>
