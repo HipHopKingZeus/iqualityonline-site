@@ -7,7 +7,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://iqualityonline.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -29,10 +29,6 @@
     <image:image>
       <image:loc>https://iqualityonline.com/assets/tc-hustle-cover-billboard.png</image:loc>
       <image:title>TC Hustle cover</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://iqualityonline.com/assets/zeus-podcast-cover.jpg</image:loc>
-      <image:title>The Zeus Podcast cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://iqualityonline.com/assets/rise-of-the-prophet-ep-cover.jpg</image:loc>
