@@ -371,7 +371,25 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34p
 /* ---------- accessibility additions (optimization pass) ---------- */
 picture{display:contents}
 .skip-link{position:absolute;left:16px;top:-70px;z-index:200;background:var(--panel);color:var(--ink);padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--line2)}
-.skip-link:focus{top:12px}</style>
+.skip-link:focus{top:12px}
+/* ---------- button and label symmetry (Dec 2026) ---------- */
+.btn{justify-content:center;text-align:center}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;justify-items:stretch;text-align:center;margin-top:14px}
+.row .price,.row .soon-note{justify-self:center;text-align:center}
+.row .btn{width:100%;justify-content:center;text-align:center}
+.prod .row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;justify-items:stretch;text-align:center}
+.feat{display:flex;flex-direction:column}
+.feat .f-body{display:flex;flex-direction:column;flex:1}
+.feat .f-body>.row,.feat .f-body>.tier-pair,.feat .f-body>.hp-links{margin-top:auto}
+.hp-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:18px;align-items:stretch}
+.hp-links .btn{width:100%;justify-content:center;text-align:center}
+.btn-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.btn-pair .btn{width:100%;justify-content:center;text-align:center}
+.tier-triple{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cat-nav .btn{flex:1 1 150px;justify-content:center;text-align:center}
+.waitlist-fields .btn{flex:1 1 200px;justify-content:center;text-align:center}
+@media(max-width:560px){.tier-triple{grid-template-columns:1fr;gap:14px}.hp-links{grid-template-columns:1fr;gap:14px}.btn-pair{grid-template-columns:1fr;gap:14px}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -579,7 +597,7 @@ picture{display:contents}
     </div>
   </section>
 
-  <!-- TC HUSTLE, TRAFFIC CONTROL GUIDES BY ZAHER NEKET --><section class="blk" id="tc-hustle" style="padding-top:20px"><div class="wrap"><div class="sec-head reveal" style="text-align:center;margin-inline:auto"><span class="tag">New · Traffic Control</span><h2>TC Hustle</h2></div><article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></article></div></section>
+  <!-- TC HUSTLE, TRAFFIC CONTROL GUIDES BY ZAHER NEKET --><section class="blk" id="tc-hustle" style="padding-top:20px"><div class="wrap"><div class="sec-head reveal" style="text-align:center;margin-inline:auto"><span class="tag">New · Traffic Control</span><h2>TC Hustle</h2></div><article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div></article></div></section>
 
   <!-- THE MUSIC, TO OWN ON GUMROAD -->
   <section class="blk" id="music-assets" style="padding-top:20px">
@@ -602,7 +620,7 @@ picture{display:contents}
         <p>Two of our downloads cost nothing at all. Take a free sample of The Spiritual Survival Code, the book at the heart of this house, or the Free Basic tier of TC Hustle, the traffic control guide built on ten years of protecting lives on the road.</p>
       </div>
       <div class="reveal" style="text-align:center;max-width:640px;margin-inline:auto">
-        <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center">
+        <div class="btn-pair">
           <a class="btn btn-pri" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free book sample</a>
           <a class="btn btn-ghost" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Get TC Hustle Free Basic</a>
         </div>
@@ -716,7 +734,7 @@ picture{display:contents}
         <p>Built on over 10 years in the industry, and on one thing: saving lives.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></article>
+        <article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div></article>
       </div>
     </section>
     <div class="ebooks-soon" id="coming-soon">
