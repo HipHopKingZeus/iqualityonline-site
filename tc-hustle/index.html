@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<meta name="description" content="TC Hustle: traffic control guides built on 10 years of real-world experience. Free Basic tier, Pro A$49, The Complete Manual A$129. By Zaher Neket, HSR." />
+<meta name="author" content="Zaher Neket" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png?v=3" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="canonical" href="https://iqualityonline.com/tc-hustle" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#05070d" />
+<meta property="og:site_name" content="I.Quality Online" />
+<meta property="og:title" content="TC Hustle | Traffic Control Guides by Zaher Neket — I.Quality Online" />
+<meta property="og:description" content="The traffic control guide written from the road itself: Free Basic free, Pro A$49, The Complete Manual A$129. Built on one thing: saving lives." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://iqualityonline.com/tc-hustle" />
+<meta property="og:locale" content="en_AU" />
+<title>TC Hustle | Traffic Control Guides by Zaher Neket — I.Quality Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  color-scheme: dark;
+  --bg:#05070d; --bg2:#090d18; --panel:#0c1220; --panel2:#101828;
+  --line:rgba(120,170,255,.16); --line2:rgba(120,170,255,.32);
+  --ink:#eef3fb; --muted:#9fb0c9; --faint:#8aa0c0;
+  --blue:#2ea8ff; --blue2:#0395fc; --cyan:#38e1ff; --gold:#e3b959;
+  --grad:linear-gradient(92deg,#38e1ff 0%,#2ea8ff 55%,#7aa8ff 100%);
+  --gold-grad:linear-gradient(92deg,#f6d789 0%,#e3b959 55%,#b98a1e 100%);
+  --shadow:0 24px 60px rgba(0,0,0,.5);
+  --r:18px;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    color-scheme: light;
+    --bg:#eef2f9; --bg2:#e4ebf6; --panel:#ffffff; --panel2:#f4f8ff;
+    --line:rgba(10,60,140,.14); --line2:rgba(10,60,140,.3);
+    --ink:#0a1526; --muted:#42546f; --faint:#54678a;
+    --shadow:0 24px 50px rgba(20,60,130,.14);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3","Helvetica Neue",Arial,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Libre Franklin","Helvetica Neue",Arial,system-ui,sans-serif;line-height:1.12;margin:0}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+::selection{background:var(--blue2);color:#fff}
+header{border-bottom:1px solid var(--line);background:var(--bg2)}
+.nav{display:flex;align-items:center;gap:18px;min-height:72px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex:0 1 auto;min-width:0;padding-right:12px}
+.brand img{width:42px;height:42px;flex:none;border-radius:12px;border:1px solid var(--line2)}
+.brand b{font-family:"Libre Franklin";font-size:1.06rem;letter-spacing:.01em;white-space:nowrap}
+.brand b span{color:var(--blue)}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:var(--muted);text-decoration:none;font-weight:600;padding:8px 10px;border-radius:8px}
+nav.main a:hover{color:var(--blue)}
+nav.main a.active{color:var(--ink);background:var(--panel2)}
+main{padding:64px 0 72px}
+.services{max-width:960px}
+.services h1{font-size:clamp(2rem,4.4vw,2.9rem);font-weight:800;margin:0 0 20px}
+.services .lead{color:var(--muted);font-size:1.08rem;margin:0 0 38px;max-width:46rem}
+.services .lead strong{color:var(--ink)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.svc h2{font-size:1.28rem;font-weight:800;margin:0 0 12px}
+.svc p{color:var(--muted);margin:0}
+.how{margin-top:44px;background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:28px}
+.how h2{font-size:1.32rem;font-weight:800;margin:0 0 14px}
+.how ol{color:var(--muted);margin:0 0 16px;padding-left:22px}
+.how li{margin-bottom:8px}
+.how p{color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:34px}
+@media(max-width:860px){.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.foot{grid-template-columns:1fr}}
+.foot h4{font-family:"Libre Franklin";font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 14px}
+.foot a{display:block;color:var(--muted);text-decoration:none;padding:5px 0;font-weight:600}
+.foot a:hover{color:var(--blue)}
+.foot .fb{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.foot .fb a{display:inline-block;padding:0}
+.foot .fb img{width:40px;height:40px;border-radius:11px;border:1px solid var(--line2)}
+.foot p{color:var(--faint);font-size:.92rem;margin:0;max-width:20rem}
+.foot-legal{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;display:flex;gap:6px 26px;flex-wrap:wrap}
+.foot-legal a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:4px 0}
+.foot-legal a:hover{color:var(--blue)}
+.foot-base{border-top:1px solid var(--line);margin-top:22px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--faint);font-size:.88rem}
+</style>
+<style>
+.cover{max-width:520px;margin:22px auto;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.price{font-family:"Libre Franklin";font-weight:900;font-size:1.6rem;color:var(--gold)}
+.pbtn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:1rem;padding:13px 24px;border-radius:12px;background:var(--blue2);color:#fff;font-family:"Libre Franklin";margin:6px 8px 6px 0}
+.pbtn.ghost{background:transparent;border:1px solid var(--line2);color:var(--ink)}
+.tiers{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:20px 0}
+.tier{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.faq h3{margin:18px 0 6px;font-size:1.05rem}
+.author-block{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin:22px 0;font-family:"Libre Franklin";font-weight:700;line-height:1.5}
+.waitlist-fields{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.waitlist-fields input{background:var(--panel2);border:1px solid var(--line2);border-radius:12px;color:var(--ink);font:inherit;padding:12px 14px;min-height:44px;flex:1 1 220px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "TC Hustle Free Basic Tier",
+      "image": "https://iqualityonline.com/assets/tc-hustle-cover-billboard.png",
+      "description": "The free starting tier of TC Hustle, the traffic control guide written by Zaher Neket from 10 years of real-world experience on the road.",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://iqualityonline.gumroad.com/l/wfgezg",
+        "priceCurrency": "AUD",
+        "price": "0",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "TC Hustle Pro Tier",
+      "image": "https://iqualityonline.com/assets/tc-hustle-cover-billboard.png",
+      "description": "The Pro tier of TC Hustle, the traffic control guide written by Zaher Neket, HSR, from 10 years of real-world experience.",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://iqualityonline.gumroad.com/l/qvuzwc",
+        "priceCurrency": "AUD",
+        "price": "49",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "TC Hustle: The Complete Manual",
+      "image": "https://iqualityonline.com/assets/tc-hustle-cover-billboard.png",
+      "description": "The Complete Manual: the full TC Hustle traffic control guide by Zaher Neket, built on one thing: saving lives on the road.",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://iqualityonline.gumroad.com/l/mngbk",
+        "priceCurrency": "AUD",
+        "price": "129",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the Free Basic tier really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TC Hustle Free Basic costs A$0 on Gumroad. Take it, read it, and decide from there whether the Pro tier or The Complete Manual is worth your money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who wrote TC Hustle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zaher Neket: HSR - Health & Safety Representative, with 10 years of real-world experience, fully ticketed across Categories 1, 2 and 3, on local roads, council roads, VicRoads and freeways."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is TC Hustle official training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and it does not pretend to be. TC Hustle is a field guide written from a decade of real work on the road. It sits alongside your accredited ticket training, never instead of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get my copy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every tier is a digital download through Gumroad, our shop. Checkout, and the guide is delivered to your email straight away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which tier should I start with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with Free Basic if you are new or curious. Step up to Pro for the fuller working guide, or go straight to The Complete Manual if you want everything in one place."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://iqualityonline.com/#organization",
+  "name": "I.Quality Online",
+  "url": "https://iqualityonline.com/",
+  "description": "Independent Melbourne publishing house: the home of The Zeus Podcast, books and guides by Zaher Neket, the music of Zeus The Prophet, and The Prophet's Circle, a free community.",
+  "foundingDate": "2024",
+  "taxID": "13 545 613 551",
+  "email": "admin@iqualityonline.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU" },
+  "logo": "https://iqualityonline.com/assets/logo-iq-online.jpg",
+  "sameAs": [
+    "https://www.instagram.com/zeustheprophet/",
+    "https://www.instagram.com/theofficialzeuspodcast/",
+    "https://www.instagram.com/theprophetscircle/",
+    "https://www.youtube.com/@TheZeusPodcastNetwork",
+    "https://www.youtube.com/@zeustheprophet",
+    "https://open.spotify.com/artist/5orsEGpptFpSh7wBzyQkyI",
+    "https://open.spotify.com/show/2GhCPrS6n4L3o1JjZVriK3",
+    "https://x.com/zeustheprophet",
+    "https://linkedin.com/in/zaherneket",
+    "https://zeustheprophet.com/"
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://iqualityonline.com/" aria-label="I.Quality Online, back to home">
+      <picture><source srcset="/assets/logo-iq-online.webp" type="image/webp"><img src="/assets/logo-iq-online.jpg" alt="" width="720" height="720" decoding="async"></picture>
+      <b>I.Quality <span>Online</span>™</b>
+    </a>
+    <nav class="main" aria-label="Primary">
+      <a href="https://iqualityonline.com/#/home">Home</a>
+      <a href="https://iqualityonline.com/#/ebooks">Shop</a>
+      <a href="https://iqualityonline.com/#/about">About</a>
+      <a href="https://iqualityonline.com/#/ebooks">E-Books</a>
+      <a href="https://iqualityonline.com/#/music">Music</a>
+      <a href="https://iqualityonline.com/#/podcast">Podcast</a>
+      <a href="https://iqualityonline.com/services" class="active" aria-current="page">Services</a>
+      <a href="https://iqualityonline.com/#/circle">The Prophet's Circle</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<article class="services">
+
+<h1>TC Hustle &#8212; Traffic Control Hustle</h1>
+<p class="lead">Traffic control is not a job you learn from a slideshow. TC Hustle is the traffic control guide written from the road itself: ten years of real shifts, real weather, real drivers and real near misses, turned into the manual Zaher Neket wishes someone had handed him on day one.</p>
+<div class="cover"><img src="/assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle, the traffic control guide by Zaher Neket" width="1024" height="1024" /></div>
+<div class="author-block">Written by Zaher Neket<br />HSR - Health &amp; Safety Representative<br />10 Years of Real-World Experience<br />Fully Ticketed: Categories 1, 2 and 3<br />Local Roads. Council Roads. VicRoads. Freeways. All of it.</div>
+<h2>Built on one thing: saving lives</h2>
+<p>Every page of TC Hustle is built on one thing: saving lives, and doing right by yourself, the client and the public. Traffic control looks simple from the driver&#8217;s seat. From behind the bat it is a discipline: reading speed, reading people, holding your nerve when a driver decides the road rules are a suggestion, and going home safe at the end of every shift. This guide teaches the mindset and the craft that ten years on the road burns into you, the layer that sits on top of the ticket and turns a certificate into a controller.</p>
+<p>&#8220;It could literally save your life out there on the unforgiving roads.&#8221; That is Zaher Neket on The Complete Manual, and it is the standard the whole TC Hustle range is written to.</p>
+<h2>Choose your tier</h2>
+<div class="tiers">
+<section class="tier"><h3>Free Basic</h3><p><span class="price">A$0</span></p><p>The starting tier, free for the people. Get the foundations and the mindset, and see for yourself how this house writes a working guide.</p><p><a class="pbtn ghost" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Get Free Basic</a></p></section>
+<section class="tier"><h3>Pro</h3><p><span class="price">A$49</span></p><p>The step up for working controllers and serious starters: the fuller TC Hustle guide for people who want more than the basics.</p><p><a class="pbtn" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Get TC Hustle Pro</a></p></section>
+<section class="tier"><h3>The Complete Manual</h3><p><span class="price">A$129</span></p><p>Everything, in one place. The full manual, written to be kept, reread and leaned on across a whole career on the road.</p><p><a class="pbtn" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">Get The Complete Manual</a></p></section>
+</div>
+<h2>From the road, for the road</h2>
+<p>TC Hustle is published by I.Quality Online, Zaher Neket&#8217;s independent Melbourne publishing house, and it is updated as the work and the standards evolve. However you come in, free or at the top tier, you are reading the same author, the same decade and the same standard: protect life first, every shift, every road, every time.</p>
+<h2>Who TC Hustle is for</h2>
+<p>It is for the new starter who has the ticket and wants the truth about the work before the first shift. It is for the ticketed controller who knows the gap between the course and the road, because that gap is where people get hurt. And it is for anyone who works around live traffic and wants to understand what the person holding the bat is actually doing, and why. TC Hustle does not replace accredited training, and it never claims to. What it gives you is the decade of experience that training cannot fit into a classroom.</p>
+<section class="faq"><h2>Questions, answered</h2>
+<h3>Is the Free Basic tier really free?</h3><p>Yes. TC Hustle Free Basic costs A$0 on Gumroad. Take it, read it, and decide from there whether the Pro tier or The Complete Manual is worth your money.</p>
+<h3>Who wrote TC Hustle?</h3><p>Zaher Neket: HSR - Health & Safety Representative, with 10 years of real-world experience, fully ticketed across Categories 1, 2 and 3, on local roads, council roads, VicRoads and freeways.</p>
+<h3>Is TC Hustle official training?</h3><p>No, and it does not pretend to be. TC Hustle is a field guide written from a decade of real work on the road. It sits alongside your accredited ticket training, never instead of it.</p>
+<h3>How do I get my copy?</h3><p>Every tier is a digital download through Gumroad, our shop. Checkout, and the guide is delivered to your email straight away.</p>
+<h3>Which tier should I start with?</h3><p>Start with Free Basic if you are new or curious. Step up to Pro for the fuller working guide, or go straight to The Complete Manual if you want everything in one place.</p>
+</section>
+
+</article>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="fb"><a href="https://iqualityonline.com/" aria-label="I.Quality Online, back to home"><picture><source srcset="/assets/logo-iq-online.webp" type="image/webp"><img src="/assets/logo-iq-online.jpg" alt="I.Quality Online logo: a gold eagle with wings spread above the words I.Quality Online in dark blue, with Est. 2024 underneath, on a cream background" width="720" height="720" decoding="async" loading="lazy"></picture></a><b style="font-family:'Libre Franklin'">I.Quality <span style="color:var(--blue)">Online</span></b></div>
+        <p>The umbrella brand of Zaher Neket: The Zeus Podcast, Zeus The Prophet, the books and guides, and The Prophet's Circle. Melbourne, Australia.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="https://iqualityonline.com/#/home">Home</a><a href="https://iqualityonline.com/#/about">About</a><a href="https://iqualityonline.com/#/ebooks">E-Books</a><a href="https://iqualityonline.com/#/music">Music</a><a href="https://iqualityonline.com/#/podcast">Podcast</a><a href="https://iqualityonline.com/services">Services</a><a href="https://iqualityonline.com/#/circle">The Prophet's Circle</a>
+      </div>
+      <div>
+        <h4>Listen</h4>
+        <a href="https://open.spotify.com/show/2GhCPrS6n4L3o1JjZVriK3" target="_blank" rel="noopener">Podcast on Spotify</a>
+        <a href="https://open.spotify.com/artist/5orsEGpptFpSh7wBzyQkyI" target="_blank" rel="noopener">Music on Spotify</a>
+        <a href="https://www.youtube.com/@TheZeusPodcastNetwork" target="_blank" rel="noopener">YouTube Network</a>
+        <a href="https://podcasts.apple.com/au/podcast/the-zeus-podcast/id1870829275" target="_blank" rel="noopener">Apple Podcasts</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="https://www.instagram.com/zeustheprophet/" target="_blank" rel="noopener">Instagram · @zeustheprophet</a>
+        <a href="https://www.instagram.com/theofficialzeuspodcast/" target="_blank" rel="noopener">Instagram · Podcast</a>
+        <a href="https://www.instagram.com/theprophetscircle/" target="_blank" rel="noopener">Instagram · The Prophet's Circle</a>
+        <a href="https://x.com/zeustheprophet" target="_blank" rel="noopener">X · @zeustheprophet</a>
+        <a href="https://linkedin.com/in/zaherneket" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://zeustheprophet.com/" target="_blank" rel="noopener">zeustheprophet.com</a>
+      </div>
+    </div>
+    <nav class="foot-legal" aria-label="Legal">
+        <a href="/terms">Terms</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/refunds">Refunds</a>
+        <a href="/disclaimer">Disclaimer</a>
+        <a href="/intellectual-property">Intellectual Property</a>
+    </nav>
+    <div class="foot-base">
+      <span>&copy; 2026 I.Quality Online™ — ABN 13 545 613 551 &middot; Zaher Neket &middot; Melbourne, Australia</span>
+      <span>Podcast &middot; Music &middot; Books &middot; Community</span>
+    </div>
+  </div>
+<div class="wrap"><p style="margin:14px 0 0;font-size:.9rem">I.Quality Online · ABN 13 545 613 551 · Melbourne, Australia</p></div>
+</footer>
+<div class="wrap"><p style="margin:14px 0 0;font-size:.9rem">I.Quality Online · ABN 13 545 613 551 · Melbourne, Australia</p></div>
+<script>
+(function(){
+  var btn = document.getElementById('backToTopBtn');
+  if(!btn) return;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function onScroll(){
+    if(window.scrollY > 600){ btn.classList.add('show'); } else { btn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  btn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
