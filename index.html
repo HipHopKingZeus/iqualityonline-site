@@ -43,7 +43,7 @@
   --bg:#05070d; --bg2:#090d18; --panel:#0c1220; --panel2:#101828;
   --line:rgba(120,170,255,.16); --line2:rgba(120,170,255,.32);
   --ink:#eef3fb; --muted:#9fb0c9; --faint:#8aa0c0;
-  --blue:#2ea8ff; --blue2:#0395fc; --cyan:#38e1ff; --gold:#e3b959;
+  --blue:#2ea8ff; --blue-text:#2ea8ff; --blue2:#0395fc; --cyan:#38e1ff; --gold:#e3b959;
   --grad:linear-gradient(92deg,#38e1ff 0%,#2ea8ff 55%,#7aa8ff 100%);
   --gold-grad:linear-gradient(92deg,#f6d789 0%,#e3b959 55%,#b98a1e 100%);
   --shadow:0 24px 60px rgba(0,0,0,.5);
@@ -54,7 +54,7 @@
     color-scheme: light;
     --bg:#eef2f9; --bg2:#e4ebf6; --panel:#ffffff; --panel2:#f4f8ff;
     --line:rgba(10,60,140,.14); --line2:rgba(10,60,140,.3);
-    --ink:#0a1526; --muted:#42546f; --faint:#54678a;
+    --ink:#0a1526; --muted:#42546f; --faint:#54678a; --blue-text:#0263BE;
     --shadow:0 24px 50px rgba(20,60,130,.14);
   }
 }
@@ -63,7 +63,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3","Helvetica Neue",Arial,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3,.disp{font-family:"Libre Franklin","Helvetica Neue",Arial,system-ui,sans-serif;line-height:1.12;margin:0}
 img{max-width:100%;display:block}
-a{color:var(--blue)}
+a{color:var(--blue-text)}
 button,[role="button"],a.btn,a.chip{min-height:2.75rem}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 ::selection{background:var(--blue2);color:#fff}
@@ -77,7 +77,7 @@ header.scrolled{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop
 .brand img{width:42px;height:42px;flex:none;border-radius:12px;border:1px solid var(--line2)}
 .brand b{font-family:"Libre Franklin";font-size:1.06rem;letter-spacing:.01em;white-space:nowrap}
 .nav-cta{white-space:nowrap}
-.brand b span{color:var(--blue)}
+.brand b span{color:var(--blue-text)}
 nav.main{margin-left:auto;display:flex;gap:4px}
 nav.main a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 14px;border-radius:10px;transition:.2s;white-space:nowrap;flex-shrink:0}
 nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--panel2)}
@@ -141,7 +141,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--panel2)}
 /* ---------- logo hero (first thing on the home page) ---------- */
 .logo-hero{padding:124px 22px 6px;text-align:center}
 .logo-link{display:inline-flex;flex-direction:column;align-items:center;gap:20px;text-decoration:none;border-radius:24px}
-.logo-link img{width:min(540px,88vw);height:auto;aspect-ratio:auto;object-fit:contain;border-radius:22px;border:1px solid rgba(227,185,89,.45);box-shadow:var(--shadow),0 18px 54px rgba(227,185,89,.16);transition:transform .25s ease,box-shadow .25s ease}
+.logo-link img{width:min(540px,88vw);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:22px;border:1px solid rgba(227,185,89,.45);box-shadow:var(--shadow),0 18px 54px rgba(227,185,89,.16);transition:transform .25s ease,box-shadow .25s ease}
 @media(max-width:640px){.logo-hero{padding:108px 16px 6px}.logo-link img{width:min(540px,94vw)}}
 .logo-link:hover img,.logo-link:focus-visible img{transform:translateY(-3px);box-shadow:var(--shadow),0 24px 64px rgba(227,185,89,.26)}
 .logo-link:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
@@ -180,16 +180,16 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--panel2)}
 .marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:15px 0}
 .mq-track{display:flex;gap:0;width:max-content;animation:mq 30s linear infinite}
 .mq-track span{font-family:"Libre Franklin";font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.85rem;color:var(--faint);padding:0 26px;white-space:nowrap}
-.mq-track span b{color:var(--blue);font-weight:700}
+.mq-track span b{color:var(--blue-text);font-weight:700}
 .mq-track a{color:inherit;text-decoration:none}
-.mq-track a:hover,.mq-track a:focus-visible{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.mq-track a:hover,.mq-track a:focus-visible{color:var(--blue-text);text-decoration:underline;text-underline-offset:4px}
 .marquee:hover .mq-track,.marquee:focus-within .mq-track{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- sections ---------- */
 section.blk{padding:96px 0}
 .sec-head{max-width:44rem;margin-bottom:44px}
-.sec-head .tag{color:var(--blue);font-family:"Libre Franklin";font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase}
+.sec-head .tag{color:var(--blue-text);font-family:"Libre Franklin";font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase}
 .sec-head h2{font-size:clamp(2.3rem,4.4vw,3.3rem);font-weight:800;margin:12px 0 12px;letter-spacing:-.01em}
 .sec-head p{color:var(--muted);margin:0}
 .reveal{transition:opacity .7s ease,transform .7s ease}
@@ -225,8 +225,8 @@ section.blk{padding:96px 0}
 .badge{position:absolute;top:12px;left:12px;font-family:"Libre Franklin";font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:rgba(4,10,20,.78);color:#cfe6ff;border:1px solid var(--line2);backdrop-filter:blur(6px)}
 .badge.soon{color:#0d0a02;background:var(--gold);border-color:transparent}
 .prod .p-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.prod h3{font-size:1.08rem;font-weight:700}
-.prod .cat{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"}
+.prod h2,.prod h3{font-size:1.08rem;font-weight:700}
+.prod .cat{color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"}
 .prod p{color:var(--muted);font-size:.93rem;margin:0;flex:1}
 .prod .row{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
 .price{font-family:"Libre Franklin";font-weight:800;font-size:1.15rem}
@@ -236,7 +236,7 @@ section.blk{padding:96px 0}
 .prod .cover.travel-cover,.trio-grid .prod .cover.travel-cover{aspect-ratio:4/4.1}
 .prod .cover.travel-cover img{padding:18px;object-fit:contain;width:100%;height:100%}
 .feat.single .f-img.travel-cover{background:var(--bg2)}
-.feat.single .f-img.travel-cover img{aspect-ratio:1426/994;padding:0;object-fit:contain;width:100%;height:auto}
+.feat.single .f-img.travel-cover img{aspect-ratio:1156/806;padding:0;object-fit:contain;width:100%;height:auto}
 .prod:hover .cover.travel-cover img,.feat.single:hover .f-img.travel-cover img{transform:none}/* TC Hustle featured section: cover left, tiers right on wide screens */.feat.single.tc-hustle{display:grid;grid-template-columns:minmax(0,440px) 1fr}.feat.single.tc-hustle .f-img{display:flex;align-items:center}.feat.single.tc-hustle .tier{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px}.tier-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.tier-pair .tier{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;margin-top:0;text-align:center}.tier-pair .tier .btn{width:100%;text-align:center;justify-content:center}@media(max-width:560px){.tier-pair{grid-template-columns:1fr;gap:14px}}@media(max-width:860px){.feat.single.tc-hustle{grid-template-columns:1fr}}
 
 /* ---------- coming soon ---------- */
@@ -295,16 +295,16 @@ a.cover:focus-visible,a.f-img:focus-visible,a.about-photo:focus-visible,a.cb-img
 .faq details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:12px;overflow:hidden}
 .faq summary{cursor:pointer;font-family:"Libre Franklin";font-weight:700;padding:19px 22px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:3rem}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--blue);font-size:1.4rem;font-weight:400;transition:transform .25s}
+.faq summary::after{content:"+";color:var(--blue-text);font-size:1.4rem;font-weight:400;transition:transform .25s}
 .faq details[open ] summary::after{transform:rotate(45deg)}
 .faq .a{padding:0 22px 20px;color:var(--muted)}
 footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34px}
 .foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:34px}
 @media(max-width:860px){.foot{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.foot{grid-template-columns:1fr}}
-.foot h4{font-family:"Libre Franklin";font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 14px}
+.foot h3{font-family:"Libre Franklin";font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 14px;line-height:1.6}
 .foot a{display:block;color:var(--muted);text-decoration:none;padding:5px 0;font-weight:600}
-.foot a:hover{color:var(--blue)}
+.foot a:hover{color:var(--blue-text)}
 .foot .fb{display:flex;gap:12px;align-items:center;margin-bottom:14px}
 .foot .fb img{width:40px;height:40px;border-radius:11px;border:1px solid var(--line2)}
 .foot p{color:var(--faint);font-size:.92rem;margin:0;max-width:20rem}
@@ -313,7 +313,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34p
 .foot-base{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--faint);font-size:.88rem}
 .foot-legal{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;display:flex;gap:6px 26px;flex-wrap:wrap}
 .foot-legal a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:4px 0}
-.foot-legal a:hover{color:var(--blue)}
+.foot-legal a:hover{color:var(--blue-text)}
 
 /* ---------- home company intro + trio ---------- */
 .company-intro{max-width:820px;margin:0 auto;text-align:center}
@@ -345,7 +345,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34p
 .page-head h2 .grad-gold{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .page-head p{color:var(--muted);max-width:38rem;margin:0;font-size:1.05rem}
 .backlink{display:inline-flex;align-items:center;gap:8px;color:var(--muted);text-decoration:none;font-weight:700;font-family:"Libre Franklin";font-size:.9rem}
-.backlink:hover{color:var(--blue)}
+.backlink:hover{color:var(--blue-text)}
 .route-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 @media(max-width:1020px){.route-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:540px){.route-grid{grid-template-columns:1fr}}
@@ -355,7 +355,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:56px 0 34p
 .route-card .rc-body{padding:20px}
 .route-card h3{font-size:1.15rem;font-weight:700;margin-bottom:6px}
 .route-card p{color:var(--muted);font-size:.93rem;margin:0 0 12px}
-.route-card .rc-link{color:var(--blue);font-family:"Libre Franklin";font-weight:700;font-size:.9rem}
+.route-card .rc-link{color:var(--blue-text);font-family:"Libre Franklin";font-weight:700;font-size:.9rem}
 .detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 @media(max-width:860px){.detail-grid{grid-template-columns:1fr}}
 .tracklist{list-style:none;margin:0 0 22px;padding:0;color:var(--muted)}
@@ -566,30 +566,30 @@ picture{display:contents}
       </div>
       <div class="trio-grid" id="shopGrid">
         <article class="prod reveal" data-cat="book">
-          <a class="cover" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="760" height="1216" decoding="async" loading="lazy"></picture><span class="badge">Children's Storybook</span></a>
+          <a class="cover" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="742" height="1186" decoding="async" loading="lazy"></picture><span class="badge">Children's Storybook</span></a>
           <div class="p-body">
             <span class="cat">Storybook · Book One</span>
-            <h3>The Magical Journey of Kitana and Brandon</h3>
+            <h2>The Magical Journey of Kitana and Brandon</h2>
             <p>A magical adventure full of wonder, courage and heart, written to spark imagination in every young reader.</p>
             <div class="row"><span class="price">A$4.99</span><a class="btn btn-pri btn-sm" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener">Buy on Kindle AU</a></div>
             <p style="font-size:.82rem;margin:6px 0 0">Amazon Australia price. Amazon US lists it in US dollars.</p>
           </div>
         </article>
         <article class="prod reveal" data-cat="book">
-          <a class="cover" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="760" height="1086" decoding="async" loading="lazy"></picture><span class="badge">E-Book</span></a>
+          <a class="cover" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="830" height="1186" decoding="async" loading="lazy"></picture><span class="badge">E-Book</span></a>
           <div class="p-body">
             <span class="cat">E-Book · 11 Principles</span>
-            <h3>The Spiritual Survival Code</h3>
+            <h2>The Spiritual Survival Code</h2>
             <p>Eleven principles to live by, written from real life, real faith and real recovery. The book at the heart of this house.</p>
             <div class="row"><span class="price">A$7.99</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free sample</a><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener">Buy on Gumroad</a></div>
             <p style="margin:8px 0 0"><a href="/spiritual-survival-code">Discover The Spiritual Survival Code</a></p>
           </div>
         </article>
         <article class="prod reveal" data-cat="guide">
-          <a class="cover travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><source srcset="assets/melbourne-travel-guide-cover.jpg" type="image/jpeg"><img src="assets/melbourne-travel-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1426" height="994" decoding="async" loading="lazy"></picture><span class="badge">Available Now</span></a>
+          <a class="cover travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><img src="assets/melbourne-travel-guide-cover.webp" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1156" height="806" decoding="async" loading="lazy"></picture><span class="badge">Available Now</span></a>
           <div class="p-body">
             <span class="cat">Travel Guide</span>
-            <h3>The Ultimate Melbourne Travel Guide</h3>
+            <h2>The Ultimate Melbourne Travel Guide</h2>
             <p>Melbourne through the eyes of a local who loves this city, the places, the food and the hidden corners most visitors never find.</p>
             <div class="row"><span class="price">A$24.99</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener">Buy Now</a></div><p style="margin:8px 0 0;font-size:.85rem;font-weight:600">Launch offer: use code ZAHER for 20 percent off, pay A$19.99.</p><p style="margin:8px 0 0"><a href="/melbourne-travel-guide">See what&#8217;s inside The Ultimate Melbourne Travel Guide</a></p>
           </div>
@@ -600,7 +600,7 @@ picture{display:contents}
     </div>
   </section>
 
-  <!-- TC HUSTLE, TRAFFIC CONTROL GUIDES BY ZAHER NEKET --><section class="blk" id="tc-hustle" style="padding-top:20px"><div class="wrap"><div class="sec-head reveal" style="text-align:center;margin-inline:auto"><span class="tag">New · Traffic Control</span><h2>TC Hustle</h2></div><article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div><p style="margin-top:14px"><a href="/tc-hustle">Compare the three TC Hustle tiers in full</a></p></article></div></section>
+  <!-- TC HUSTLE, TRAFFIC CONTROL GUIDES BY ZAHER NEKET --><section class="blk" id="tc-hustle" style="padding-top:20px"><div class="wrap"><div class="sec-head reveal" style="text-align:center;margin-inline:auto"><span class="tag">New · Traffic Control</span><h2>TC Hustle</h2></div><article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.webp" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div><p style="margin-top:14px"><a href="/tc-hustle">Compare the three TC Hustle tiers in full</a></p></article></div></section>
 
   <!-- THE MUSIC, TO OWN ON GUMROAD -->
   <section class="blk" id="music-assets" style="padding-top:20px">
@@ -610,7 +610,7 @@ picture{display:contents}
         <h2>The music, to own</h2>
         <p>The Rise of the Prophet EP is free for the people on Gumroad, pay what you want. If the music has blessed you, Support the Music is how you give back and keep it coming.</p>
       </div>
-      <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/rise-of-the-prophet" target="_blank" rel="noopener" aria-label="Get The Rise of the Prophet EP on Gumroad"><picture><source srcset="assets/rise-of-the-prophet-ep-cover.webp" type="image/webp"><img src="assets/rise-of-the-prophet-ep-cover.jpg" alt="The Rise of the Prophet EP cover: Zeus The Prophet in a black tank top, sunglasses and a cross necklace, with large golden wings and a glowing halo behind him against fiery orange clouds, with a Parental Advisory Explicit Content label in the corner" width="800" height="800" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Music · EP · 10 Tracks</span><h3>The Rise of the Prophet EP</h3><p>Ten tracks of conscious Melbourne hip hop from Zeus The Prophet, including Free Palestine as track 4. The full EP is a digital download on Gumroad, free, pay what you want.</p><div class="tier-pair"><div class="tier"><span class="price">Free · Pay what you want</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/rise-of-the-prophet" target="_blank" rel="noopener">Get the EP on Gumroad</a></div><div class="tier"><span class="price">Pay what you want</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/ioerbe" target="_blank" rel="noopener">Support the Music</a></div></div><p style="font-size:.85rem;margin-top:10px">Streaming and the story behind the songs live on the <a href="#/music">Music page</a>, and the EP&#8217;s home on the web is <a href="https://zeustheprophet.com/music" target="_blank" rel="noopener">zeustheprophet.com/music</a>.</p></div></article>
+      <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/rise-of-the-prophet" target="_blank" rel="noopener" aria-label="Get The Rise of the Prophet EP on Gumroad"><picture><source srcset="assets/rise-of-the-prophet-ep-cover.webp" type="image/webp"><img src="assets/rise-of-the-prophet-ep-cover.jpg" alt="The Rise of the Prophet EP cover: Zeus The Prophet in a black tank top, sunglasses and a cross necklace, with large golden wings and a glowing halo behind him against fiery orange clouds, with a Parental Advisory Explicit Content label in the corner" width="800" height="800" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Music · EP · 10 Tracks</span><h3>The Rise of the Prophet EP</h3><p>Ten tracks of conscious Melbourne hip hop from Zeus The Prophet, including Free Palestine as track 4. The full EP is a digital download on Gumroad, free, pay what you want.</p><div class="tier-pair"><div class="tier"><span class="price">Free · Pay what you want</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/rise-of-the-prophet" target="_blank" rel="noopener">Get the EP on Gumroad</a></div><div class="tier"><span class="price">Pay what you want</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/ioerbe" target="_blank" rel="noopener">Support the Music</a></div></div><p style="font-size:.85rem;margin-top:10px">Streaming and the story behind the songs live on the <a href="#/music">Music page</a>, and the EP&#8217;s home on the web is <a href="https://zeustheprophet.com/music" target="_blank" rel="noopener">zeustheprophet.com/music</a>.</p></div></article>
     </div>
   </section>
 
@@ -644,7 +644,7 @@ picture{display:contents}
   <section class="blk" style="padding-top:36px"><div class="wrap about-grid">
     <a class="about-photo reveal" href="https://www.instagram.com/zeustheprophet/" target="_blank" rel="noopener" aria-label="Zaher Neket, Zeus The Prophet, on Instagram"><picture><source srcset="assets/zaher-neket-portrait.webp" type="image/webp"><img src="assets/zaher-neket-portrait.jpg" alt="Portrait of Zaher Neket, founder of I.Quality Online, known as Zeus The Prophet: wearing a cream fedora with a dark band, a colorful patterned shirt and a white scarf, with one finger resting thoughtfully against his chin" width="800" height="800" decoding="async" loading="lazy"></picture></a>
     <div class="reveal">
-      <span class="tag" style="color:var(--blue);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">The Founder</span>
+      <span class="tag" style="color:var(--blue-text);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">The Founder</span>
       <h2 style="margin-top:12px">Zaher Neket, known as Zeus The Prophet</h2>
       <p>Based in <b>Melbourne</b>, Zaher is a man of faith, an artist, an author, and the host of The Zeus Podcast.</p>
       <p>He produces, edits and hosts <b>The Zeus Podcast</b> as Zeus The Prophet, recording on Riverside and publishing to Spotify, Apple Podcasts and YouTube, and he releases music as <b>Zeus The Prophet</b>, including The Rise of the Prophet EP and the single Unity.</p>
@@ -660,12 +660,12 @@ picture{display:contents}
   <section class="blk" style="padding-top:0"><div class="wrap">
     <div class="detail-grid">
       <div class="mission-band reveal">
-        <span class="tag" style="color:var(--blue);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Mission Statement</span>
+        <span class="tag" style="color:var(--blue-text);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Mission Statement</span>
         <p class="mission-quote" style="margin-top:18px">To give everything I create one quality home, and to build work that helps people live by truth, faith and family, and be better than they were yesterday.</p>
         <p>I.Quality Online exists to publish books, guides, music and conversation that carry a real message: no excuses, only solutions, and growth that starts within and reaches everyone it touches.</p>
       </div>
       <div class="mission-band reveal">
-        <span class="tag" style="color:var(--blue);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Why I Created This Business</span>
+        <span class="tag" style="color:var(--blue-text);font-family:'Libre Franklin';font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Why I Created This Business</span>
         <h3 style="margin-top:14px">One home, built from the ground up</h3>
         <p>I created I.Quality Online because everything I make was scattered, the podcast in one place, the music in another, the books somewhere else. I built this business so it all has <b>one clean, professional home</b> under one name.</p>
         <p>I also built it to last. This brand has to work in the real world, so the books, the guides built from this city, and the community around the work can grow into something that stands on its own for years to come.</p>
@@ -707,7 +707,7 @@ picture{display:contents}
         <p>Stories of wonder, written to spark imagination, bravery and a love of reading in young readers everywhere.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single reveal"><a class="f-img" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="760" height="1216" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Book One</span><h3>The Magical Journey of Kitana and Brandon</h3><p>A magical adventure full of wonder, courage and heart. A storybook written to spark imagination, bravery and a love of reading in young readers everywhere.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$4.99</span><a class="btn btn-pri btn-sm" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener">Buy on Kindle AU</a></div><p style="font-size:.82rem;margin:6px 0 0">Amazon Australia price. Amazon US lists it in US dollars.</p></div></article>
+        <article class="feat single reveal"><a class="f-img" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener" aria-label="Buy The Magical Journey of Kitana and Brandon on Kindle"><picture><source srcset="assets/kitana-brandon-book-cover.webp" type="image/webp"><img src="assets/kitana-brandon-book-cover.jpg" alt="Cover of The Magical Journey of Kitana and Brandon, Book One, by Zaher Neket: an illustrated girl with dark curly hair in front and a boy behind her holding a glowing orb, in a starlit forest with a hanging lantern" width="742" height="1186" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Book One</span><h3>The Magical Journey of Kitana and Brandon</h3><p>A magical adventure full of wonder, courage and heart. A storybook written to spark imagination, bravery and a love of reading in young readers everywhere.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$4.99</span><a class="btn btn-pri btn-sm" href="https://www.amazon.com.au/dp/B0DDHXWC13" target="_blank" rel="noopener">Buy on Kindle AU</a></div><p style="font-size:.82rem;margin:6px 0 0">Amazon Australia price. Amazon US lists it in US dollars.</p></div></article>
       </div>
     </section>
     <section class="ebook-cat" id="faith-and-spirituality">
@@ -717,7 +717,7 @@ picture{display:contents}
         <p>A code for the soul: principles to live by, written from real life, real faith and real recovery.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="760" height="1086" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">E-Book · 11 Principles</span><h3>The Spiritual Survival Code</h3><p>Eleven principles to live by, written from real life, real faith and real recovery. Published on Gumroad on 20 November 2026, written by Zaher Neket.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$7.99</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free sample</a><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener">Buy on Gumroad</a></div><p style="margin:8px 0 0"><a href="/spiritual-survival-code">Discover The Spiritual Survival Code</a></p></div></article>
+        <article class="feat single reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener" aria-label="Buy The Spiritual Survival Code on Gumroad"><picture><source srcset="assets/spiritual-survival-code-cover.webp" type="image/webp"><img src="assets/spiritual-survival-code-cover.jpg" alt="Cover of The Spiritual Survival Code, 11 Principles to Live By, written by Zaher Neket: gold lettering over dark storm clouds with a beam of light breaking through and a ring of symbols across the top" width="830" height="1186" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">E-Book · 11 Principles</span><h3>The Spiritual Survival Code</h3><p>Eleven principles to live by, written from real life, real faith and real recovery. Published on Gumroad on 20 November 2026, written by Zaher Neket.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$7.99</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/zezhw" target="_blank" rel="noopener">Get the free sample</a><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/jnlnql" target="_blank" rel="noopener">Buy on Gumroad</a></div><p style="margin:8px 0 0"><a href="/spiritual-survival-code">Discover The Spiritual Survival Code</a></p></div></article>
       </div>
     </section>
     <section class="ebook-cat" id="travel-guides">
@@ -727,7 +727,7 @@ picture{display:contents}
         <p>Guides to the city we call home, written by a local who loves this city.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single reveal"><a class="f-img travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><source srcset="assets/melbourne-travel-guide-cover.jpg" type="image/jpeg"><img src="assets/melbourne-travel-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1426" height="994" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Travel Guide</span><h3>The Ultimate Melbourne Travel Guide</h3><p>Melbourne through the eyes of a local who loves this city, the places, the food and the hidden corners most visitors never find. Published live on Gumroad.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$24.99</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener">Buy Now</a></div><p style="margin:8px 0 0;font-size:.85rem;font-weight:600">Launch offer: use code ZAHER for 20 percent off, pay A$19.99.</p><p style="margin:8px 0 0"><a href="/melbourne-travel-guide">See what&#8217;s inside The Ultimate Melbourne Travel Guide</a></p></div></article>
+        <article class="feat single reveal"><a class="f-img travel-cover" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener" aria-label="Buy The Ultimate Melbourne Travel Guide on Gumroad"><picture><img src="assets/melbourne-travel-guide-cover.webp" alt="Cover of The Ultimate Melbourne Travel Guide showing the Melbourne skyline at dusk, bright yellow Bangers title, the I.Quality Online eagle in the river and Written by ZAHER NEKET at the bottom" width="1156" height="806" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Travel Guide</span><h3>The Ultimate Melbourne Travel Guide</h3><p>Melbourne through the eyes of a local who loves this city, the places, the food and the hidden corners most visitors never find. Published live on Gumroad.</p><div class="row" style="display:flex;align-items:center;justify-content:space-between"><span class="price">A$24.99</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/owmzj" target="_blank" rel="noopener">Buy Now</a></div><p style="margin:8px 0 0;font-size:.85rem;font-weight:600">Launch offer: use code ZAHER for 20 percent off, pay A$19.99.</p><p style="margin:8px 0 0"><a href="/melbourne-travel-guide">See what&#8217;s inside The Ultimate Melbourne Travel Guide</a></p></div></article>
       </div>
     </section>
     <section class="ebook-cat" id="traffic-control-guides">
@@ -737,7 +737,7 @@ picture{display:contents}
         <p>Built on over 10 years in the industry, and on one thing: saving lives.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.png" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div></article>
+        <article class="feat single tc-hustle reveal"><a class="f-img" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener" aria-label="Buy TC Hustle: The Complete Manual on Gumroad"><picture><img src="assets/tc-hustle-cover-billboard.webp" alt="TC Hustle billboard cover: Ten years protecting lives. Master the Traffic Control Hustle." width="1024" height="1024" decoding="async" loading="lazy"></picture></a><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:'Libre Franklin'">Traffic Control · Guides</span><h3>TC Hustle</h3><p>Traffic Control Hustle by Zaher Neket, former HSR and Traffic Manager with over 10 years in the industry. Built on one thing: saving lives, and doing right by yourself, the client and the public.</p><p class="mission-quote">“It could literally save your life out there on the unforgiving roads.”</p><p style="font-size:.85rem;font-weight:600">— Zaher Neket, on The Complete Manual</p><div class="tier-pair tier-triple"><div class="tier"><span class="price">Free</span><a class="btn btn-ghost btn-sm" href="https://iqualityonline.gumroad.com/l/wfgezg" target="_blank" rel="noopener">Free Basic</a></div><div class="tier"><span class="price">A$49</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/qvuzwc" target="_blank" rel="noopener">Pro</a></div><div class="tier"><span class="price">A$129</span><a class="btn btn-pri btn-sm" href="https://iqualityonline.gumroad.com/l/mngbk" target="_blank" rel="noopener">The Complete Manual</a></div></div></div></article>
       </div>
     </section>
     <div class="ebooks-soon" id="coming-soon">
@@ -747,9 +747,9 @@ picture{display:contents}
         <p>Three more books are being finished right now, and they are the ones people keep asking about. Here is your first look.</p>
       </div>
       <div class="detail-grid">
-        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/melbourne-culinary-guide-cover.webp" type="image/webp"><img src="assets/melbourne-culinary-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Culinary Guide: the title in black and blue over a white table with spring rolls, dumplings, chillies and herbs around the edges, and the gold I.Quality Online eagle logo in the center" width="760" height="1075" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Food Guide · 153 Pages · Coming Soon</span><h3>The Ultimate Melbourne Culinary Guide</h3><p>153 pages of pure Melbourne flavor. The hidden laneway kitchens, the legendary family tables, the dumplings worth crossing the city for, and the road trips built around one perfect meal, from Phillip Island and the Great Ocean Road to Peninsula Hot Springs, Puffing Billy and Healesville. Built with the venues themselves, this is not just a list of places to eat. It is a love letter to a city that eats like nowhere else on earth, and it is coming soon.</p><div class="row"><span class="soon-note">Coming soon</span></div><p style="margin:8px 0 0"><a href="/melbourne-culinary-guide">Join the waitlist for The Ultimate Melbourne Culinary Guide</a></p></div></article>
-        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/kitana-golden-timeline-cover.webp" type="image/webp"><img src="assets/kitana-golden-timeline-cover.jpg" alt="Cover of The Extraordinary Adventures of Kitana and Brandon, The Golden Timeline, written by Zaher Neket: Kitana in a teal dress and Brandon with a backpack holding glowing leaves with a small orange dragon between them, in front of pyramids at sunset with Egyptian figures carrying stone blocks" width="832" height="1248" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Coming Soon</span><h3>The Extraordinary Adventures of Kitana and Brandon</h3><p>The Golden Timeline. Kitana and Brandon step into ancient Egypt, where glowing leaves, a little dragon and a golden timeline lead them on their next big adventure. Wonder, courage and heart, for every young reader. Written by Zaher Neket, and it is on the way.</p><div class="row"><span class="soon-note">Coming soon</span></div></div></article>
-        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/blueprint-for-happiness-cover.webp" type="image/webp"><img src="assets/blueprint-for-happiness-cover.jpg" alt="Cover of The Blueprint to Happiness, written by Zaher Neket: THE BLUEPRINT TO HAPPINESS in large bold gold letters over bright lush green fields, a winding path through wildflowers toward a golden sunrise, with Written by Zaher Neket in large gold letters at the bottom" width="800" height="1200" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">New Book · Coming Soon</span><h3>The Blueprint to Happiness</h3><p>Happiness is not luck. It is built, one honest choice at a time. The Blueprint to Happiness is Zaher Neket's most personal book yet, a step by step map drawn from real life, real faith and real rebuilding, for anyone who refuses to stay where the hard seasons left them. No empty motivation, just the blueprint: how to think, how to heal, and how to build a life that feels good to wake up in. It is on the way, and it will be worth the wait.</p><div class="row"><span class="soon-note">Coming soon</span></div></div></article>
+        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/melbourne-culinary-guide-cover.webp" type="image/webp"><img src="assets/melbourne-culinary-guide-cover.jpg" alt="Cover of The Ultimate Melbourne Culinary Guide: the title in black and blue over a white table with spring rolls, dumplings, chillies and herbs around the edges, and the gold I.Quality Online eagle logo in the center" width="760" height="1075" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Food Guide · 153 Pages · Coming Soon</span><h3>The Ultimate Melbourne Culinary Guide</h3><p>153 pages of pure Melbourne flavor. The hidden laneway kitchens, the legendary family tables, the dumplings worth crossing the city for, and the road trips built around one perfect meal, from Phillip Island and the Great Ocean Road to Peninsula Hot Springs, Puffing Billy and Healesville. Built with the venues themselves, this is not just a list of places to eat. It is a love letter to a city that eats like nowhere else on earth, and it is coming soon.</p><div class="row"><span class="soon-note">Coming soon</span></div><p style="margin:8px 0 0"><a href="/melbourne-culinary-guide">Join the waitlist for The Ultimate Melbourne Culinary Guide</a></p></div></article>
+        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/kitana-golden-timeline-cover.webp" type="image/webp"><img src="assets/kitana-golden-timeline-cover.jpg" alt="Cover of The Extraordinary Adventures of Kitana and Brandon, The Golden Timeline, written by Zaher Neket: Kitana in a teal dress and Brandon with a backpack holding glowing leaves with a small orange dragon between them, in front of pyramids at sunset with Egyptian figures carrying stone blocks" width="832" height="1248" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">Children's Storybook · Coming Soon</span><h3>The Extraordinary Adventures of Kitana and Brandon</h3><p>The Golden Timeline. Kitana and Brandon step into ancient Egypt, where glowing leaves, a little dragon and a golden timeline lead them on their next big adventure. Wonder, courage and heart, for every young reader. Written by Zaher Neket, and it is on the way.</p><div class="row"><span class="soon-note">Coming soon</span></div></div></article>
+        <article class="feat single reveal"><div class="f-img"><picture><source srcset="assets/blueprint-for-happiness-cover.webp" type="image/webp"><img src="assets/blueprint-for-happiness-cover.jpg" alt="Cover of The Blueprint to Happiness, written by Zaher Neket: THE BLUEPRINT TO HAPPINESS in large bold gold letters over bright lush green fields, a winding path through wildflowers toward a golden sunrise, with Written by Zaher Neket in large gold letters at the bottom" width="800" height="1200" decoding="async" loading="lazy"></picture></div><div class="f-body"><span class="cat" style="color:var(--blue-text);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-family:"Libre Franklin"">New Book · Coming Soon</span><h3>The Blueprint to Happiness</h3><p>Happiness is not luck. It is built, one honest choice at a time. The Blueprint to Happiness is Zaher Neket's most personal book yet, a step by step map drawn from real life, real faith and real rebuilding, for anyone who refuses to stay where the hard seasons left them. No empty motivation, just the blueprint: how to think, how to heal, and how to build a life that feels good to wake up in. It is on the way, and it will be worth the wait.</p><div class="row"><span class="soon-note">Coming soon</span></div></div></article>
       </div>
     </div>
   </div></section>
@@ -800,7 +800,7 @@ picture{display:contents}
     <div class="circle-band reveal">
       <a class="cb-img" href="https://www.instagram.com/theprophetscircle/" target="_blank" rel="noopener" aria-label="Follow The Prophet's Circle on Instagram"><picture><source srcset="assets/prophets-circle-artwork.webp" type="image/webp"><img src="assets/prophets-circle-artwork.jpg" alt="The Prophet's Circle artwork: six people sitting in a circle around a campfire at sunset, with a glowing cross in the sky above them and a church on a hill in the distance. Text reads Join the Path of Enlightenment and Awakening, The Prophet's Circle, and Seek Wisdom, Find Purpose, Embrace Unity." width="800" height="800" decoding="async" loading="lazy"></picture></a>
       <div class="cb-body">
-        <span class="tag" style="color:var(--blue);font-family:"Libre Franklin";font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Community</span>
+        <span class="tag" style="color:var(--blue-text);font-family:"Libre Franklin";font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase">Community</span>
         <h3>Built through Christ Consciousness</h3>
         <p>The Prophet's Circle is the community around Zeus The Prophet, built through Christ Consciousness and the love of Jesus Christ, who is Zaher's Lord and Savior first and foremost. A place to belong, grow and walk the journey together.</p>
         <p style="color:var(--muted);margin:0 0 22px">Follow along as The Prophet's Circle grows, and step in through Instagram.</p>
@@ -841,22 +841,22 @@ picture{display:contents}
   <div class="wrap">
     <div class="foot">
       <div>
-        <div class="fb"><a href="#/home" aria-label="I.Quality Online, back to home"><picture><source srcset="assets/logo-iq-online.webp" type="image/webp"><img src="assets/logo-iq-online.jpg" alt="I.Quality Online logo: a gold eagle with wings spread above the words I.Quality Online in dark blue, with Est. 2024 underneath, on a cream background" width="720" height="720" decoding="async" loading="lazy"></picture></a><b style="font-family:"Libre Franklin"">I.Quality <span style="color:var(--blue)">Online</span></b></div>
+        <div class="fb"><a href="#/home" aria-label="I.Quality Online, back to home"><picture><source srcset="assets/logo-iq-online.webp" type="image/webp"><img src="assets/logo-iq-online.jpg" alt="I.Quality Online logo: a gold eagle with wings spread above the words I.Quality Online in dark blue, with Est. 2024 underneath, on a cream background" width="720" height="720" decoding="async" loading="lazy"></picture></a><b style="font-family:"Libre Franklin"">I.Quality <span style="color:var(--blue-text)">Online</span></b></div>
         <p>The umbrella brand of Zaher Neket: The Zeus Podcast, Zeus The Prophet, the books and guides, and The Prophet's Circle. Melbourne, Australia.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h3>Explore</h3>
         <a href="#/home">Home</a><a href="#/about">About</a><a href="#/ebooks">E-Books</a><a href="#/music">Music</a><a href="#/podcast">Podcast</a><a href="/services">Services</a><a href="#/circle">The Prophet's Circle</a>
       </div>
       <div>
-        <h4>Listen</h4>
+        <h3>Listen</h3>
         <a href="https://open.spotify.com/show/2GhCPrS6n4L3o1JjZVriK3" target="_blank" rel="noopener">Podcast on Spotify</a>
         <a href="https://open.spotify.com/artist/5orsEGpptFpSh7wBzyQkyI" target="_blank" rel="noopener">Music on Spotify</a>
         <a href="https://www.youtube.com/@TheZeusPodcastNetwork" target="_blank" rel="noopener">YouTube Network</a>
         <a href="https://podcasts.apple.com/au/podcast/the-zeus-podcast/id1870829275" target="_blank" rel="noopener">Apple Podcasts</a>
       </div>
       <div>
-        <h4>Connect</h4>
+        <h3>Connect</h3>
         <a href="https://www.instagram.com/zeustheprophet/" target="_blank" rel="noopener">Instagram · @zeustheprophet</a>
         <a href="https://www.instagram.com/theofficialzeuspodcast/" target="_blank" rel="noopener">Instagram · Podcast</a>
         <a href="https://www.instagram.com/theprophetscircle/" target="_blank" rel="noopener">Instagram · The Prophet's Circle</a>
